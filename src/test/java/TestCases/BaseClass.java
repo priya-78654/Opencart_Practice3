@@ -28,6 +28,7 @@ public class BaseClass {
 		
 		//Loading config.properties file
 		FileReader file = new FileReader(".//src/test/resources/config.properties");
+		p = new Properties();   
 		p.load(file);
 		
 		logger = LogManager.getLogger(this.getClass());

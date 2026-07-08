@@ -16,14 +16,17 @@ public class HomePage extends BasePage{
 	WebElement myAccountlink;
 	@FindBy(xpath="//a[normalize-space()='Register']")
 	WebElement registerLink;
+	@FindBy(xpath="//a[normalize-space()='Login']")
+	WebElement login;
 	
 	//Action methods
 	public void clickMyAccount() {
 		myAccountlink.click();
 	}
-	
 	public void clickRegisterLink() {
 		registerLink.click();
 	}
-
+	public void clickLogin() {
+		login.click();
+	}
 }

@@ -16,3 +16,9 @@
 21:31:41.736 [TestNG-tests-2] INFO  TestCases.TC001_AccountRegistration.verify_account(TC001_AccountRegistration.java:41)oggger - ********Finished TC001_AccountRegistartionPage**********
 21:31:43.173 [TestNG-tests-3] INFO  TestCases.TC001_AccountRegistration.verify_account(TC001_AccountRegistration.java:15)oggger - *******Starting TC001_AccountRegistrationPage********
 21:31:46.047 [TestNG-tests-3] INFO  TestCases.TC001_AccountRegistration.verify_account(TC001_AccountRegistration.java:41)oggger - ********Finished TC001_AccountRegistartionPage**********
+23:43:19.437 [main] INFO  TestCases.TC002_LoginTest.verify_logindetails(TC002_LoginTest.java:14)oggger - ****** Starting TC002_LoginTest
+23:43:49.295 [main] INFO  TestCases.TC002_LoginTest.verify_logindetails(TC002_LoginTest.java:14)oggger - ****** Starting TC002_LoginTest
+23:46:26.794 [main] INFO  TestCases.TC002_LoginTest.verify_logindetails(TC002_LoginTest.java:14)oggger - ****** Starting TC002_LoginTest
+23:49:09.354 [main] INFO  TestCases.TC002_LoginTest.verify_logindetails(TC002_LoginTest.java:14)oggger - ****** Starting TC002_LoginTest
+23:50:46.421 [main] INFO  TestCases.TC002_LoginTest.verify_logindetails(TC002_LoginTest.java:14)oggger - ****** Starting TC002_LoginTest
+23:50:48.926 [main] INFO  TestCases.TC002_LoginTest.verify_logindetails(TC002_LoginTest.java:34)oggger - ****** Finished TC002_LoginTest
