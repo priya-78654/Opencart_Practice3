@@ -6,7 +6,8 @@
   <parameter name="browser" value="chrome"/>
   <classes>
  <!-- <class name="TestCases.TC001_AccountRegistration"></class>-->
-  <class name="TestCases.TC002_LoginTest"></class>
+  <!--<class name="TestCases.TC002_LoginTest"></class>-->
+    <class name="TestCases.TC003_LoginDDT"></class>
   </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
