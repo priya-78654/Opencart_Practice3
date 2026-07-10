@@ -14,19 +14,14 @@ public class MyAccountPage extends BasePage{
 	//Locators
 	@FindBy(xpath="//h1[text()='My Account']")
 	WebElement msgHeading;
-	/*
-	 * @FindBy(xpath="//span[normalize-space()='My Account']") WebElement
-	 * loginMyaccount;
-	 * 
-	 * @FindBy(xpath="//a[@class='dropdown-item'][normalize-space()='Logout']")
-	 * WebElement logoutMyaccount;
-	 */
+	  
+	@FindBy(xpath="//a[@class='list-group-item'][normalize-space()='Logout']")
+	WebElement logoutMyaccount;
+	 
     
-    //Action methods
-	/*
-	 * public void myAccountlogin() { loginMyaccount.click(); } public void
-	 * logoutAccount() { logoutMyaccount.click(); }
-	 */
+    
+	
+	//Action methods
     public boolean isMyAccountExist() {
     	try {
     		return (msgHeading.isDisplayed());
@@ -35,4 +30,9 @@ public class MyAccountPage extends BasePage{
     	}
     	
     }
+    
+    public void logoutAccount() { 
+		  logoutMyaccount.click(); 
+	  
+	  }
 }
