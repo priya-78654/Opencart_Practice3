@@ -9,7 +9,7 @@ import PageObjects.HomePage;
 
 public class TC001_AccountRegistration extends BaseClass{
 
-	@Test
+	@Test(groups={"Regression", "Master"})
 	public void verify_account() {
 		//Calling homepage elements
 		logger.info("*******Starting TC001_AccountRegistrationPage********");
